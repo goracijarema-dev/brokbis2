@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="БРОКБІЗНЕС - інформаційні послуги у сфері бізнес-аналітики, відкриті позиції, реферальна система та контакти компанії."
+    />
+    <title>БРОКБІЗНЕС - бізнес-аналітика нового рівня</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="cursor-light" aria-hidden="true"></div>
+
+    <header class="site-header" aria-label="Головна навігація">
+      <a class="brand" href="#hero" data-scroll-to="hero" aria-label="БРОКБІЗНЕС">
+        <span>БРОК</span><span>БІЗНЕС</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Розділи сайту">
+        <a href="#careers" data-scroll-to="careers">Позиції</a>
+        <a href="#referral" data-scroll-to="referral">Реферали</a>
+        <a href="#contacts" data-scroll-to="contacts">Реквізити</a>
+      </nav>
+
+      <button class="contact-button" type="button" data-open-contact>
+        <span>Контакт</span>
+        <i data-lucide="send" aria-hidden="true"></i>
+      </button>
+    </header>
+
+    <nav class="snap-dots" aria-label="Навігація по блоках">
+      <a href="#hero" data-scroll-to="hero" aria-label="Про компанію"></a>
+      <a href="#careers" data-scroll-to="careers" aria-label="Вакансії"></a>
+      <a href="#referral" data-scroll-to="referral" aria-label="Реферальна система"></a>
+      <a href="#contacts" data-scroll-to="contacts" aria-label="Контакти"></a>
+    </nav>
+
+    <main class="snap-shell" id="snapShell">
+      <section class="panel hero-panel" id="hero" data-section>
+        <canvas class="scene-canvas hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="data-rails" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="section-inner hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Інформаційні послуги у сфері бізнес-аналітики</p>
+            <h1>
+              <span>БРОКБІЗНЕС</span>
+              <small>аналітика для рішень, що рухають капітал</small>
+            </h1>
+            <p class="lead">
+              До компанії звертаються клієнти з ціллю примножити свій капітал
+              на таких активах як акції, криптовалюта, сировина та валюта.
+            </p>
+            <p>
+              Відштовхуючись від аналізу нашого аналітичного відділу, ми маємо
+              можливість надавати клієнтам інформацію по типу як, на чому і де
+              можна заробити зараз.
+            </p>
+          </div>
+
+          <div class="asset-orchestra reveal" aria-label="Класи активів">
+            <div class="asset-card">
+              <i data-lucide="chart-candlestick" aria-hidden="true"></i>
+              <span>Акції</span>
+            </div>
+            <div class="asset-card">
+              <i data-lucide="bitcoin" aria-hidden="true"></i>
+              <span>Криптовалюта</span>
+            </div>
+            <div class="asset-card">
+              <i data-lucide="gem" aria-hidden="true"></i>
+              <span>Сировина</span>
+            </div>
+            <div class="asset-card">
+              <i data-lucide="landmark" aria-hidden="true"></i>
+              <span>Валюта</span>
+            </div>
+          </div>
+
+          <div class="market-console reveal" aria-hidden="true">
+            <div class="console-topline">
+              <span>live intelligence layer</span>
+              <b>+12.8%</b>
+            </div>
+            <div class="console-grid">
+              <div><span>AAPL</span><b>175.42</b></div>
+              <div><span>ETH</span><b>3,184</b></div>
+              <div><span>BRENT</span><b>84.10</b></div>
+              <div><span>EUR/USD</span><b>1.08</b></div>
+            </div>
+            <div class="signal-lines">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-hint" aria-hidden="true">
+          <span></span>
+        </div>
+      </section>
+
+      <section class="panel careers-panel" id="careers" data-section>
+        <canvas class="scene-canvas salary-canvas" id="salaryCanvas" aria-hidden="true"></canvas>
+        <div class="section-inner careers-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Команда росте</p>
+            <h2>У нас відкриті позиції</h2>
+          </div>
+
+          <div class="jobs-grid">
+            <article class="job-card reveal tilt-card" data-tilt>
+              <i data-lucide="chart-no-axes-combined" aria-hidden="true"></i>
+              <h3>Аналітик</h3>
+              <p>Ринковий аналіз, пошук можливостей та підготовка інвестиційних оглядів.</p>
+            </article>
+            <article class="job-card reveal tilt-card" data-tilt>
+              <i data-lucide="messages-square" aria-hidden="true"></i>
+              <h3>Менеджер з комунікації</h3>
+              <p>Побудова відносин з клієнтами та супровід комунікаційних процесів.</p>
+            </article>
+            <article class="job-card reveal tilt-card" data-tilt>
+              <i data-lucide="radio-tower" aria-hidden="true"></i>
+              <h3>СММ спеціаліст</h3>
+              <p>Контент, просування бренду та сильна присутність у соціальних мережах.</p>
+            </article>
+            <article class="job-card reveal tilt-card" data-tilt>
+              <i data-lucide="user-check" aria-hidden="true"></i>
+              <h3>Менеджер з утримання клієнтів</h3>
+              <p>Підтримка клієнтів, сервісна якість та довгострокова лояльність.</p>
+            </article>
+            <article class="job-card reveal tilt-card" data-tilt>
+              <i data-lucide="graduation-cap" aria-hidden="true"></i>
+              <h3>Бізнес тренер</h3>
+              <p>Навчання команд, партнерів і клієнтів ефективним робочим стратегіям.</p>
+            </article>
+            <article class="job-card reveal tilt-card" data-tilt>
+              <i data-lucide="briefcase-business" aria-hidden="true"></i>
+              <h3>Адмін позиції</h3>
+              <p>Організація внутрішніх процесів і стабільна операційна робота компанії.</p>
+            </article>
+          </div>
+
+          <div class="salary-showcase reveal">
+            <div>
+              <span>Середня заробітна плата наших агентів становить</span>
+              <strong>понад <b data-counter="1500">0</b>$</strong>
+            </div>
+            <div class="salary-meter" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <button class="micro-cta" type="button" data-open-contact>
+              <span>Обговорити позицію</span>
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel referral-panel" id="referral" data-section>
+        <canvas class="scene-canvas referral-canvas" id="referralCanvas" aria-hidden="true"></canvas>
+        <div class="section-inner referral-inner">
+          <div class="referral-copy reveal">
+            <p class="eyebrow">Реферальна система</p>
+            <h2>Розвивай команду - отримуй більше</h2>
+            <p>
+              Наш штат активно збільшується. Якщо у кандидата є друзі, знайомі
+              або колеги, які володіють потрібними мовами, нехай зв'яжуться з
+              рекрутером, який їм телефонував.
+            </p>
+          </div>
+
+          <div class="language-matrix reveal" aria-label="Важливі мови">
+            <span>Чеська</span>
+            <span>Німецька</span>
+            <span>Італійська</span>
+            <span>Англійська</span>
+            <span>Польська</span>
+          </div>
+
+          <div class="reward-panel reveal">
+            <i data-lucide="badge-dollar-sign" aria-hidden="true"></i>
+            <div>
+              <span>За кожного кандидата компанія готова платити за носія</span>
+              <strong><b data-counter="200">0</b>$ та вище</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel contacts-panel" id="contacts" data-section>
+        <div class="section-inner contacts-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Офіційна інформація</p>
+            <h2>Реквізити та контакти</h2>
+          </div>
+
+          <div class="contacts-layout">
+            <article class="info-block reveal">
+              <i data-lucide="building-2" aria-hidden="true"></i>
+              <h3>БРОКБІЗНЕС</h3>
+              <p>
+                Компанія надає інформаційні послуги у сфері бізнес-аналітики та
+                працює з клієнтами, які шукають якісну інформацію для рішень на
+                фінансових і товарних ринках.
+              </p>
+            </article>
+
+            <article class="info-block reveal">
+              <i data-lucide="file-badge-2" aria-hidden="true"></i>
+              <h3>Реквізити</h3>
+              <ul>
+                <li><span>Код ЄДРПОУ</span><strong>36000822</strong></li>
+                <li>
+                  <span>Головний офіс</span>
+                  <strong>Україна, 01032, місто Київ, вулиця Саксаганського, будинок 115А</strong>
+                </li>
+                <li><span>Філіали</span><strong>Львів та Івано-Франківськ</strong></li>
+              </ul>
+            </article>
+
+            <article class="info-block contact-block reveal">
+              <i data-lucide="headphones" aria-hidden="true"></i>
+              <h3>Зв'язатися з нами</h3>
+              <a class="contact-link telegram" href="https://t.me/brokbusiness" target="_blank" rel="noopener">
+                <i data-lucide="send" aria-hidden="true"></i>
+                <span>Telegram<strong>@brokbusiness</strong></span>
+              </a>
+              <a class="contact-link phone" href="tel:+380973515742">
+                <i data-lucide="phone-call" aria-hidden="true"></i>
+                <span>Телефон<strong>+38 (097) 351 57 42</strong></span>
+              </a>
+              <button class="micro-cta full" type="button" data-open-contact>
+                <span>Відкрити контакти</span>
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="contact-modal" id="contactModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-contact></div>
+      <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+        <button class="close-button" type="button" data-close-contact aria-label="Закрити контакти">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+        <p class="eyebrow">Контакти БРОКБІЗНЕС</p>
+        <h2 id="contactTitle">Напишіть або подзвоніть</h2>
+        <p>
+          Telegram відкриє чат з менеджером. Номер телефону одразу запропонує дзвінок
+          на пристрої, який це підтримує.
+        </p>
+        <div class="modal-actions">
+          <a class="contact-link telegram" href="https://t.me/brokbusiness" target="_blank" rel="noopener">
+            <i data-lucide="send" aria-hidden="true"></i>
+            <span>Telegram<strong>@brokbusiness</strong></span>
+          </a>
+          <a class="contact-link phone" href="tel:+380973515742">
+            <i data-lucide="phone-call" aria-hidden="true"></i>
+            <span>Подзвонити<strong>+38 (097) 351 57 42</strong></span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <script src="./script.js"></script>
+    <script
+      src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"
+      async
+      onload="window.lucide && window.lucide.createIcons()"
+    ></script>
+  </body>
+</html>
